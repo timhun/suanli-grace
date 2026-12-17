@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>幫幫忙說算力與恩典</title>
+    <link>https://timhun.github.io/suanli-grace/rss/feed.xml</link>
+    <description>每天早晨七點半，六到八分鐘，從投資、算力與人工智慧的現場，
+談到人背後的焦慮與掌控，再用聖經原則與兩千年前的原文字詞，
+陪你找一份不隨市場漲跌的踏實平安。</description>
+    <language>zh-TW</language>
+    <lastBuildDate>Thu, 17 Dec 2026 23:48:57 +0000</lastBuildDate>
+    <atom:link href="https://timhun.github.io/suanli-grace/rss/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://timhun.github.io/suanli-grace/img/cover.jpg</url>
+      <title>幫幫忙說算力與恩典</title>
+      <link>https://timhun.github.io/suanli-grace/rss/feed.xml</link>
+    </image>
+    <itunes:subtitle>從聖經智慧看科技、AI 與投資心態</itunes:subtitle>
+    <itunes:author>幫幫忙</itunes:author>
+    <itunes:summary>每天早晨七點半，六到八分鐘，從投資、算力與人工智慧的現場，
+談到人背後的焦慮與掌控，再用聖經原則與兩千年前的原文字詞，
+陪你找一份不隨市場漲跌的踏實平安。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://timhun.github.io/suanli-grace/img/cover.jpg" />
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Religion" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>幫幫忙</itunes:name>
+      <itunes:email>tim.oneway@gmail.com</itunes:email>
+    </itunes:owner>
+  </channel>
+</rss>
